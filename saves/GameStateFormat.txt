@@ -1,0 +1,6 @@
+[valor count]
+[ads enabled (1/0)]
+[current theme (1-2)]
+[current skin (1-3)]
+[unlocked themes (1-2)]
+[unlocked skins (1-3)]
